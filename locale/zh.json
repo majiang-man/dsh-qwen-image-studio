@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qwen-Image 生图",
+    "description": "左侧栏的图片生成页：选择一个 DSH 管理的生图模型（例如 Qwen-Image-2.1），输入提示词生成图片，并保留可回看的历史记录。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qwen-Image Studio",
+    "description": "A sidebar image-generation page: choose a DSH-managed image model (for example Qwen-Image-2.1), enter a prompt, and keep generated images in a browsable history.",
+    "detail": "docs/DETAIL.md"
+  }
+}

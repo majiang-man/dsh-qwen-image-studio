@@ -1,0 +1,29 @@
+{
+  "name": "dsh-qwen-image-studio",
+  "version": "1.3.6",
+  "description": "A sidebar image-generation studio for DeepSeek Harness that uses a DSH-managed model such as Qwen-Image-2.1.",
+  "homepage": "https://github.com/majiang-man/dsh-qwen-image-studio#readme",
+  "bugs": { "url": "https://github.com/majiang-man/dsh-qwen-image-studio/issues" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/majiang-man/dsh-qwen-image-studio.git"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "image-generation", "qwen-image"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md", "docs", "locale/*.json", "icon.svg"],
+  "engines": { "dsh": "^0.4.0-rc.1" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
