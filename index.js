@@ -514,6 +514,9 @@ function handleFile(request) {
   }
 }
 
+// Routes register on ctx.connection.fetch, so wait for that service on cold start.
+export const inject = ['connection']
+
 export function apply(ctx) {
   const connection = ctx.get('connection')
   if (!connection || !connection.fetch || typeof connection.fetch.register !== 'function') {
