@@ -1,6 +1,6 @@
 {
   "name": "dsh-qwen-image-studio",
-  "version": "1.3.7",
+  "version": "1.3.9",
   "description": "A sidebar image-generation studio for DeepSeek Harness that uses a DSH-managed model such as Qwen-Image-2.1.",
   "homepage": "https://github.com/majiang-man/dsh-qwen-image-studio#readme",
   "bugs": { "url": "https://github.com/majiang-man/dsh-qwen-image-studio/issues" },
